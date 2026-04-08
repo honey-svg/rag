@@ -1,0 +1,5 @@
+langchain-groq>=0.1.0
+python-dotenv>=0.19.0
+langchain
+langchain-core
+OPENAI_API_KEY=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
